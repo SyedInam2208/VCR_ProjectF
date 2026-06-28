@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+data/vcr_raw/
+data/*cache*
+cache/
+checkpoints/
+
+vcr_project_outputs.zip
+
+*.log
+*.tmp

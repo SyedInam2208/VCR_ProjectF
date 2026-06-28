@@ -1,0 +1,89 @@
+
+VCR Project Final Implementation Summary
+=======================================
+
+Project Title:
+Visual Commonsense Reasoning with Answer and Rationale Selection
+
+Dataset:
+Rowan/vcr dataset from Hugging Face
+
+Dataset Usage:
+The full VCR dataset was not downloaded.
+The dataset was accessed using Hugging Face streaming mode.
+A manageable subset was streamed and used because the complete image dataset is large.
+
+Used Dataset Split:
+Train flattened examples: 4161
+Validation flattened examples: 907
+
+Important Note:
+The official VCR test split does not contain public labels.
+Therefore, final evaluation was performed on the validation split.
+
+Dataset Fields Used:
+- image
+- question
+- answer_choices
+- answer_label
+- rationale_choices
+- rationale_label
+- objects
+- img_fn
+
+Tasks Implemented:
+1. Answer Selection
+2. Rationale Selection
+
+Baselines Implemented:
+1. Random baseline
+2. Majority-class baseline
+3. Text-only TF-IDF + Logistic Regression baseline
+
+Final Model:
+Multiple-choice CLIP scoring model
+Base model: openai/clip-vit-base-patch32
+CLIP encoder: frozen
+Trainable part: MLP scoring head
+Training epochs: 10
+
+Final Results:
+
+Answer Selection:
+- Best epoch: 10
+- Validation Accuracy: 0.4013
+- Validation Precision: 0.4034
+- Validation Recall: 0.4013
+- Validation F1: 0.4016
+
+Rationale Selection:
+- Best epoch: 9
+- Validation Accuracy: 0.3705
+- Validation Precision: 0.3754
+- Validation Recall: 0.3705
+- Validation F1: 0.3702
+
+Key Finding:
+The multiple-choice CLIP scoring model performed better than random, majority-class, and text-only baselines.
+This shows that Visual Commonsense Reasoning is better handled as a multiple-choice image-text scoring problem.
+
+Limitations:
+- Only a streamed subset of the full VCR dataset was used.
+- CLIP was frozen, so only the scoring head was trained.
+- CLIP has a short text length limit, so long questions and rationales may be truncated.
+- VCR requires deeper commonsense reasoning than basic image-text matching.
+- Results are improved over baselines but still moderate.
+
+Saved Outputs:
+- EDA tables
+- EDA figures
+- Baseline comparison table
+- Baseline comparison figure
+- Training history tables
+- Accuracy and loss curves
+- Confusion matrices
+- Classification reports
+- Error analysis examples
+- Final results summary
+- Trained answer selection model
+- Trained rationale selection model
