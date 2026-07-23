@@ -255,18 +255,6 @@ conda create -n vcr python=3.10 -y
 conda activate vcr
 ```
 
-On the original MacBook setup, the project was run inside an existing environment named:
-
-```text
-thesis
-```
-
-If that environment already works, it can be used instead:
-
-```bash
-conda activate thesis
-```
-
 ### 3. Install dependencies
 
 ```bash
