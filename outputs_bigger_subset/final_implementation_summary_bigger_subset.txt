@@ -1,0 +1,28 @@
+
+Visual Commonsense Reasoning - Bigger Subset Experiment Summary
+
+Dataset:
+- Bigger streamed/local-cache subset was used.
+- Final evaluation was performed on the labelled validation split.
+- Official VCR test labels are not publicly available, so test accuracy/F1 is not reported.
+
+Model:
+- CLIP image-text encoder was frozen.
+- A trainable MLP scoring head was used for multiple-choice answer and rationale selection.
+- Best model checkpoints were saved immediately during training to avoid losing results if the kernel crashes.
+
+Saved Models:
+- Answer model: ../models/vcr_clip_answer_selection_model_bigger_subset.pt
+- Rationale model: ../models/vcr_clip_rationale_selection_model_bigger_subset.pt
+
+Final Results:
+- Answer Selection Accuracy: 0.4359
+- Answer Selection F1: 0.4359
+- Answer Best Epoch: 10
+
+- Rationale Selection Accuracy: 0.3941
+- Rationale Selection F1: 0.3933
+- Rationale Best Epoch: 10
+
+Important Note:
+This final save cell does not re-save model objects from memory. It uses the model checkpoints already saved during Cell 77 and Cell 78.

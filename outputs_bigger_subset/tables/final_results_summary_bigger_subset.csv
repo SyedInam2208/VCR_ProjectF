@@ -1,0 +1,3 @@
+Task,Model,Best Epoch,Accuracy,Precision,Recall,F1,Model Path
+Answer Selection,CLIP Multiple-Choice Scoring Model Bigger Subset,10,0.43591501028101437,0.43611927685750645,0.43591501028101437,0.4359097739019021,../models/vcr_clip_answer_selection_model_bigger_subset.pt
+Rationale Selection,CLIP Multiple-Choice Scoring Model Bigger Subset,10,0.39410555174777245,0.3981989267701597,0.39410555174777245,0.3932597333366371,../models/vcr_clip_rationale_selection_model_bigger_subset.pt

@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+    Answer 0       0.41      0.43      0.42       365
+    Answer 1       0.45      0.46      0.46       367
+    Answer 2       0.45      0.44      0.44       365
+    Answer 3       0.43      0.42      0.43       362
+
+    accuracy                           0.44      1459
+   macro avg       0.44      0.44      0.44      1459
+weighted avg       0.44      0.44      0.44      1459

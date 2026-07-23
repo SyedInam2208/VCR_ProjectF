@@ -1,0 +1,3 @@
+Task,Model,Accuracy,F1
+Answer Selection,Saved Bigger-Subset CLIP Model,0.43591501028101437,0.4359097739019021
+Rationale Selection,Saved Bigger-Subset CLIP Model,0.39410555174777245,0.3932597333366371

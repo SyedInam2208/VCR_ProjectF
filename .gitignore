@@ -1,13 +1,15 @@
+# Do not push dataset/cache
+data/
+
+# Python/Jupyter temporary files
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
+
+# Mac system files
 .DS_Store
 
-data/vcr_raw/
-data/*cache*
-cache/
-checkpoints/
-
-vcr_project_outputs.zip
-
-*.log
-*.tmp
+# Environment files
+.env
+.venv/
+venv/
